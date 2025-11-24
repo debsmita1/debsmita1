@@ -1,16 +1,36 @@
-## Hi there 👋
+# 👋 Hi, I'm **Debsmita** (Pronounced : They-ebs-mita)
 
-<!--
-**debsmita1/debsmita1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[LinkedIn](https://www.linkedin.com/in/debsmita-santra/)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌟 About Me
+
+I'm a **UI Developer** based in **India**, currently building **developer tools at Red Hat**. I specialize in:
+
+* ⚛️ **React**
+* 📘 **TypeScript**
+* 🧩 Frontend architectures & developer experience tooling
+
+I love crafting intuitive experiences for developers and simplifying complex workflows through thoughtful UI.
+
+---
+
+## 📌 Featured Projects
+
+I’ve pinned a bunch of projects on my GitHub profile, feel free to explore them! They reflect my work across frontend development, design systems, Backstage plugins, and developer tooling.
+
+I’ve also contributed to several repositories under my GitHub handle.
+
+---
+
+## ✨ Fun Facts
+
+* I named my pup after a Disney character.
+* I enjoy reading Indian spiritual books.
+* I’m passionate about Indian mythological and devotional literature.
+* Yoga is non-negotiable for me.
+
+---
+
+✨ *Thanks for visiting my profile! Feel free to connect or explore my work.*
