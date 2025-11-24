@@ -27,7 +27,7 @@ I’ve also contributed to several repositories under my GitHub handle.
 ## ✨ Fun Facts
 
 * I named my pup after a Disney character.
-* I enjoy reading Indian spiritual books.
+* I love recreating dishes I taste at restaurants.
 * I’m passionate about Indian mythological and devotional literature.
 * Yoga is non-negotiable for me.
 
